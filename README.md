@@ -204,8 +204,8 @@ HF_TOKEN=your_huggingface_token
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone <repo_url>
-cd SUNSET_RAG
+git clone https://github.com/RonakGhosh/sunset_rag.git
+cd sunset_rag
 ```
 
 ---
@@ -341,8 +341,3 @@ This closely follows the evidence attribution ideas proposed in the paper.
 
 Ronak Ghosh
 
----
-
-# 📜 License
-
-MIT License
